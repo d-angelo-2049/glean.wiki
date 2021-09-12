@@ -9,6 +9,11 @@ redisとかに一時的に保存とかができれば行けるかなぁという
 ## 各登場人物のpackage構成と依存関係
 
 ## goのDI
+goではdiコンテナを用いないパターンも存在するらしいが
+いずれ台頭してくるはずなので自前用意ではなくdiコンテナに頼りたい。
+googleのwireというdiコンテナが人気のよう
+まずはこれを利用してみる
+https://github.com/google/wire
 
 ## goのrest client
 
