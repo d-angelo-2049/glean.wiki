@@ -1,3 +1,5 @@
+## go の package管理
+
 
 ## goのDI
 goではdiコンテナを用いないパターンも存在するらしいが
@@ -6,7 +8,7 @@ googleのwireというdiコンテナが人気のよう
 まずはこれを利用してみる
 https://github.com/google/wire
 
-## goのrest client
+## go の rest client
 やはりまっさきにこれがでてくるだろうgin framework
 go-tutorialで簡単なapi実装も楽にできたし今回もこれで行く
 https://github.com/gin-gonic/gin
@@ -22,7 +24,7 @@ go の非同期だとgoroutineと呼ばれるgolangのコルーチンが主流�
 コルーチン自体は軽量なthreadとして認識している。golangも同様だと思われる。
 以下に説明があったので一読する。
 https://medium.com/technofunnel/understanding-golang-and-goroutines-72ac3c9a014d
-
+ストレンジ
 ## goの例外処理
 goは基本的にjavaのようなtry catchは存在しない。
 そのため、呼び元に検査例外を投げたい場合はerrorというinterfaceを戻り地に設定する。
