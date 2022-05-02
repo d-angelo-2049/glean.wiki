@@ -1,5 +1,3 @@
-# [glean] : On-boarding
-
 
 ## goのDI
 goではdiコンテナを用いないパターンも存在するらしいが
