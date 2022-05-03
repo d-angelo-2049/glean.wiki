@@ -1,5 +1,5 @@
-## go の package管理
-
+## go module の使い方
+基本的にmoduleの作り方などは[これ](https://qiita.com/uchiko/items/64fb3020dd64cf211d4e)を参考にする
 
 ## goのDI
 goではdiコンテナを用いないパターンも存在するらしいが
